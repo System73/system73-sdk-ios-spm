@@ -6,7 +6,7 @@ let package = Package(
     name: "system73-sdk-ios-spm",
 
     platforms: [
-        .iOS(.v15),    
+        .iOS(.v13),    
         .tvOS(.v15)
     ],
 
