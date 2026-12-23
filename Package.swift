@@ -32,8 +32,8 @@ let package = Package(
 
         .binaryTarget(
             name: "PolyNetSDK",
-            url: "https://artifacts.s73cloud.com/repository/maven-s73-releases/s73-polynet-plat/polynet-apple-sdk/5.2.8/polynet-apple-sdk-5.2.8.zip",
-            checksum: "d892e830d46063fc61cc7448f107d703438973a3089adda3ebea2b77511e2c3a"
+            url: "https://artifacts.s73cloud.com/repository/maven-s73-releases/s73-polynet-plat/polynet-apple-sdk/5.2.9/polynet-apple-sdk-5.2.9.zip",
+            checksum: "ba21c2ca66e7ea803876d077fe315e2e7c5486fec221e06269a359938ee5f340"
         ),
 
         .target(
