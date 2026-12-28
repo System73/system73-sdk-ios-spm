@@ -2,11 +2,13 @@
 
 Swift Package Manager distribution of the System73 PolyNet SDK.
 
-**Current version:** 5.2.8
+**Current version:** 5.2.9
+
+**New in 5.2.9:** The minimum iOS version is now 13.0 (previously 15.0). tvOS remains at 15.0.
 
 ## Supported Platforms
 
-- iOS 15.0 and later
+- iOS 13.0 and later
 - tvOS 15.0 and later
 
 macOS is not supported.
@@ -15,12 +17,12 @@ macOS is not supported.
 
 - Xcode 16.4 or newer
 - Swift 6.1 or newer (included with Xcode 16.4)
-- iOS deployment target 15.0 or later
+- iOS deployment target 13.0 or later
 - tvOS deployment target 15.0 or later
 
 The SDK binary is built and validated with Xcode 16.4.
 
-> **Note:** Swift Package Manager does not allow an app to add a package that requires a higher deployment target than the app itself. If your app supports an iOS version earlier than 15.0, you must raise its minimum to iOS 15.0 to use this package.
+> **Note:** Swift Package Manager does not allow an app to add a package that requires a higher deployment target than the app itself. If your app supports an iOS version earlier than 13.0, or a tvOS version earlier than 15.0, you must raise its minimum to use this package.
 
 ## Installation (Swift Package Manager)
 
@@ -41,7 +43,7 @@ The SDK binary is built and validated with Xcode 16.4.
      <img src="assets/2.png" width="600" alt="Enter repository URL" />
    </p>
 
-4. Set **Dependency Rule** to **Up to Next Major Version** (for example, from `5.2.8`) or choose **Exact Version** and select a specific release.
+4. Set **Dependency Rule** to **Up to Next Major Version** (for example, from `5.2.9`) or choose **Exact Version** and select a specific release.
 5. Add the package to your app target.
 
    <p align="left">
@@ -56,7 +58,7 @@ Xcode resolves and links all required components automatically.
 dependencies: [
     .package(
         url: "https://github.com/System73/system73-sdk-ios-spm.git",
-        from: "5.2.8"
+        from: "5.2.9"
     )
 ],
 targets: [
